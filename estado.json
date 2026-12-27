@@ -42,12 +42,12 @@
   "Nord Stage 4 88|andertons": {
     "precio_actual": 3699.0,
     "precio_base": 3890.0,
-    "ts": 1798347046
+    "ts": 1798394329
   },
   "Yamaha Montage M8x|andertons": {
     "precio_actual": 3960.0,
     "precio_base": 4290.0,
-    "ts": 1798347049
+    "ts": 1798394333
   },
   "Arturia KeyLab Essential 61 MkIII|andertons": {
     "precio_actual": 215.0,
@@ -132,12 +132,12 @@
   "Audient iD14 MkII|andertons": {
     "precio_actual": 125.0,
     "precio_base": 169.0,
-    "ts": 1798347059
+    "ts": 1798394344
   },
   "Universal Audio Volt 2|andertons": {
     "precio_actual": 122.0,
     "precio_base": 142.0,
-    "ts": 1798347063
+    "ts": 1798394349
   },
   "Beyerdynamic DT 990 Pro|andertons": {
     "precio_actual": 149.0,
@@ -232,12 +232,12 @@
   "EV ZLX-12P Powered Speaker|andertons": {
     "precio_actual": 436.0,
     "precio_base": 459.0,
-    "ts": 1798347077
+    "ts": 1798394363
   },
   "QSC K12.2 Powered Speaker|andertons": {
-    "precio_actual": 845.0,
-    "precio_base": 999,
-    "ts": 1786342938
+    "precio_actual": 769.0,
+    "precio_base": 841.0,
+    "ts": 1798394367
   },
   "JBL PRX ONE|andertons": {
     "precio_actual": 1359.0,
@@ -247,7 +247,7 @@
   "Ableton Live 12 Suite|andertons": {
     "precio_actual": 423.0,
     "precio_base": 529.0,
-    "ts": 1798347080
+    "ts": 1798394371
   },
   "Ableton Live 12 Suite|reverb": {
     "precio_actual": 649.0,
@@ -332,7 +332,7 @@
   "Midas M32R LIVE|andertons": {
     "precio_actual": 1599.0,
     "precio_base": 1699.0,
-    "ts": 1798347094
+    "ts": 1798394385
   },
   "Behringer Xenyx X1222USB|andertons": {
     "precio_actual": 169.0,
@@ -392,7 +392,7 @@
   "RME Fireface UFX III|andertons": {
     "precio_actual": 1999.0,
     "precio_base": 2434.0,
-    "ts": 1798347100
+    "ts": 1798394392
   },
   "Fender American Ultra II Stratocaster|andertons": {
     "precio_actual": 1999.0,
@@ -407,12 +407,12 @@
   "Lewitt LCT1040 Ultimate Microphone System|andertons": {
     "precio_actual": 2360.0,
     "precio_base": 2566.0,
-    "ts": 1798347104
+    "ts": 1798394395
   },
   "Yamaha HS8S|andertons": {
     "precio_actual": 429.0,
     "precio_base": 461.0,
-    "ts": 1798347107
+    "ts": 1798394399
   },
   "Adam T10S|andertons": {
     "precio_actual": 288.0,
@@ -452,7 +452,7 @@
   "Line 6 Helix HX Stomp|andertons": {
     "precio_actual": 419.0,
     "precio_base": 519.0,
-    "ts": 1798347111
+    "ts": 1798394405
   },
   "Boss GT-1|andertons": {
     "precio_actual": 179.0,
@@ -487,12 +487,12 @@
   "Austrian Audio OC818|andertons": {
     "precio_actual": 791.0,
     "precio_base": 879.0,
-    "ts": 1798347114
+    "ts": 1798394409
   },
   "Sennheiser e906|andertons": {
     "precio_actual": 142.0,
     "precio_base": 151.0,
-    "ts": 1798347118
+    "ts": 1798394412
   },
   "Beyerdynamic M 201|andertons": {
     "precio_actual": 372.0,
@@ -512,7 +512,7 @@
   "Sennheiser e604 3-Pack|andertons": {
     "precio_actual": 279.0,
     "precio_base": 295.0,
-    "ts": 1798347121
+    "ts": 1798394416
   },
   "DPA 4099 CORE|andertons": {
     "precio_actual": 405.0,
@@ -532,7 +532,7 @@
   "LD Systems MON 12 A G3|andertons": {
     "precio_actual": 450.0,
     "precio_base": 488.0,
-    "ts": 1798347128
+    "ts": 1798394424
   },
   "Yamaha DHR12M|andertons": {
     "precio_actual": 555.0,
@@ -542,7 +542,7 @@
   "RCF ART 710-A MK5|andertons": {
     "precio_actual": 383.0,
     "precio_base": 452.0,
-    "ts": 1798347131
+    "ts": 1798394428
   },
   "AKG D5|amazon": {
     "precio_actual": 131.6,
@@ -612,7 +612,7 @@
   "TDR Kotelnikov GE|pluginboutique": {
     "precio_actual": 19.0,
     "precio_base": 50.0,
-    "ts": 1798347070
+    "ts": 1798394356
   },
   "ATC SCM25A Pro Mk2|reverb": {
     "precio_actual": 9289.62,
@@ -642,12 +642,12 @@
   "Eventide Blackhole|pluginboutique": {
     "precio_actual": 49.0,
     "precio_base": 99.0,
-    "ts": 1798347135
+    "ts": 1798394431
   },
   "UA 1176 Classic Limiter Collection|pluginboutique": {
     "precio_actual": 49.0,
     "precio_base": 199.0,
-    "ts": 1798347066
+    "ts": 1798394353
   },
   "Sterling by Music Man StingRay Ray4|andertons": {
     "precio_actual": 299.0,
@@ -662,12 +662,12 @@
   "Vox AC30|andertons": {
     "precio_actual": 1499.0,
     "precio_base": 1629.0,
-    "ts": 1798347073
+    "ts": 1798394360
   },
   "Reason Studios Reason 14|andertons": {
     "precio_actual": 149.0,
     "precio_base": 299.0,
-    "ts": 1798347083
+    "ts": 1798394374
   },
   "Wavesfactory Spectre|pluginboutique": {
     "precio_actual": 49.0,
@@ -682,7 +682,7 @@
   "Electro-Voice RE20|andertons": {
     "precio_actual": 494.0,
     "precio_base": 549.0,
-    "ts": 1798347056
+    "ts": 1798394341
   },
   "Music Man StingRay Special|andertons": {
     "precio_actual": 2099.0,
@@ -692,26 +692,26 @@
   "Soundtoys 5.5 Bundle|pluginboutique": {
     "precio_actual": 299.0,
     "precio_base": 599.0,
-    "ts": 1798347053
+    "ts": 1798394336
   },
   "Universal Audio Apollo x16 Gen 2|andertons": {
     "precio_actual": 3599.0,
     "precio_base": 4111.0,
-    "ts": 1798347097
+    "ts": 1798394389
   },
   "Allen & Heath SQ-5|andertons": {
     "precio_actual": 2469.0,
     "precio_base": 2599.0,
-    "ts": 1798347090
+    "ts": 1798394381
   },
   "Orange Crush 35RT|andertons": {
     "precio_actual": 219.0,
     "precio_base": 239.0,
-    "ts": 1798347087
+    "ts": 1798394378
   },
   "Shure SM57|andertons": {
     "precio_actual": 97.0,
     "precio_base": 103.0,
-    "ts": 1798347042
+    "ts": 1798394325
   }
 }
